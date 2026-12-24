@@ -12,3 +12,6 @@ A personal stat tracker for Rainbow Six Siege designed primarily to track my lea
 * **General Seasonal Stats:** Display of current Rank, RP, K/D, and Win Rate.
 * **Operator-Specific Performance:** K/D and Win Rate for each selected operator to see how well my least-played operators perform.
 * **Local Storage:** Saving snapshots locally to track progress throughout the season.
+
+## Status
+This is a personal learning project (Work in Progress) built for myself and a friend to track our Rainbow Six Siege account statistics.
